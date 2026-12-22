@@ -89,9 +89,9 @@ a{color:inherit}
 /* letra */
 .cartaz{font-family:var(--font-cartaz);font-weight:400;line-height:1.05;letter-spacing:.01em;text-transform:uppercase;text-wrap:balance}
 .cartaz--xl{font-size:clamp(3.5rem,8.2vw,7.5rem);line-height:1.08}
-.cartaz--l{font-size:clamp(2.75rem,5.2vw,4.75rem);line-height:1.12}
-.cartaz--m{font-size:clamp(2.125rem,3.2vw,2.875rem);line-height:1.12}
-.cartaz--s{font-size:clamp(1.75rem,2.4vw,2.125rem);line-height:1.12}
+.cartaz--l{font-size:clamp(2.75rem,5.2vw,4.75rem);line-height:1.18}
+.cartaz--m{font-size:clamp(2.125rem,3.2vw,2.875rem);line-height:1.18}
+.cartaz--s{font-size:clamp(1.75rem,2.4vw,2.125rem);line-height:1.18}
 .abre{font-size:clamp(1.25rem,1.8vw,1.625rem);line-height:1.32;font-weight:600;font-stretch:75%;text-wrap:pretty}
 .cond{font-stretch:75%;font-weight:700}
 .kana{font-family:var(--font-kana);font-weight:400;line-height:1}
